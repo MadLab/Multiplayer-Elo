@@ -1,0 +1,12 @@
+{
+  "name": "@madlab/multiplayer-elo",
+  "version": "0.1.0",
+  "description": "A field-weighted Elo rating library for ranked multiplayer events.",
+  "type": "module",
+  "exports": "./index.js",
+  "files": ["index.js", "spec.md"],
+  "engines": {"node": ">=20"},
+  "scripts": {"test": "node --test"},
+  "repository": {"type": "git", "url": "git+https://github.com/MadLab/Multiplayer-Elo.git"},
+  "license": "Apache-2.0"
+}

@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "expectedScore": [
+    {
+      "ratings": [
+        1500,
+        1500
+      ],
+      "value": 0.5
+    },
+    {
+      "ratings": [
+        1700,
+        1500
+      ],
+      "value": 0.7597469266479578
+    },
+    {
+      "ratings": [
+        1500,
+        1700
+      ],
+      "value": 0.2402530733520421
+    }
+  ],
+  "rate": [
+    {
+      "name": "two_equal_ratings",
+      "k": 32,
+      "field": [
+        {
+          "rating": 1500,
+          "place": 1
+        },
+        {
+          "rating": 1500,
+          "place": 2
+        }
+      ],
+      "ratings": [
+        1516,
+        1484
+      ]
+    },
+    {
+      "name": "two_unequal_ratings",
+      "k": 32,
+      "field": [
+        {
+          "rating": 1500,
+          "place": 1
+        },
+        {
+          "rating": 1700,
+          "place": 2
+        }
+      ],
+      "ratings": [
+        1524.3119016527346,
+        1675.6880983472654
+      ]
+    },
+    {
+      "name": "three_with_tie",
+      "k": 32,
+      "field": [
+        {
+          "rating": 1500,
+          "place": 1
+        },
+        {
+          "rating": 1500,
+          "place": 2
+        },
+        {
+          "rating": 1500,
+          "place": 2
+        }
+      ],
+      "ratings": [
+        1522.6274169979695,
+        1488.6862915010151,
+        1488.6862915010151
+      ]
+    },
+    {
+      "name": "four_mixed_ratings",
+      "k": 64,
+      "field": [
+        {
+          "rating": 1420,
+          "place": 1
+        },
+        {
+          "rating": 1690,
+          "place": 2
+        },
+        {
+          "rating": 1510,
+          "place": 2
+        },
+        {
+          "rating": 1575,
+          "place": 4
+        }
+      ],
+      "ratings": [
+        1499.8712717730748,
+        1663.2721738319299,
+        1517.533309967753,
+        1514.3232444272423
+      ]
+    },
+    {
+      "name": "five_mixed_ratings",
+      "k": 16,
+      "field": [
+        {
+          "rating": 1200,
+          "place": 1
+        },
+        {
+          "rating": 1825,
+          "place": 2
+        },
+        {
+          "rating": 1595,
+          "place": 3
+        },
+        {
+          "rating": 1475,
+          "place": 4
+        },
+        {
+          "rating": 1600,
+          "place": 5
+        }
+      ],
+      "ratings": [
+        1228.9500277932218,
+        1821.5555606098226,
+        1592.7937264417803,
+        1470.1308363322696,
+        1581.569848822906
+      ]
+    }
+  ]
+}
