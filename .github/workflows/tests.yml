@@ -1,6 +1,10 @@
 name: Tests
 
-on: [push, pull_request]
+# Runs only on pushes to main, not on other branches, tags or pull requests,
+# to save GitHub Actions minutes.
+on:
+  push:
+    branches: [main]
 
 permissions:
   contents: read
