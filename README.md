@@ -3,7 +3,7 @@
 A field-weighted Elo rating library for races and other ranked multiplayer events. Rate a whole finishing order in one update, including ties.
 
 ```sh
-npm install --save-exact github:MadLab/Multiplayer-Elo#v0.1.0
+npm install @madlab/multiplayer-elo
 ```
 
 ```js
